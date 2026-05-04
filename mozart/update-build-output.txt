@@ -1,0 +1,854 @@
+matdubuisson@rogy:~/Desktop/mozart2$ cmake -S . -B build/ -DMOZART_CACHED_BUILD=OFF -DClang_DIR=/usr/lib/cmake/clang/ -DLLVM_DIR=/usr/lib/cmake/llvm/ -DCMAKE_BUILD_TYPE=Release
+-- | 	[General properties]
+-- | Build type: Release
+-- The CXX compiler identification is GNU 15.0.1
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- | CTest command: /usr/bin/ctest
+-- | CMake module path: /home/matdubuisson/Desktop/mozart2/cmake_local
+-- Found Git: /usr/bin/git (found version "2.48.1")
+-- | CMake current source dir: /home/matdubuisson/Desktop/mozart2
+-- | Mozart properties platform os: linux
+-- The C compiler identification is GNU 15.0.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- | Mozart property platform architecture: x86_64
+-- | Try to include optional MozartConfigVersion: NOTFOUND (Mozart source tarball build)
+-- | Execute: /usr/bin/git describe --dirty
+CMake Warning at cmake_local/MozartProperties.cmake:45 (message):
+  'git describe --dirty' did not return something sensible
+Call Stack (most recent call first):
+  CMakeLists.txt:58 (include)
+
+
+-- | Mozart property OZ version: unknown
+-- | Mozart property OZ date: Mon, 4 May 2026 10:33:03 +0200
+-- | Mozart unknown (Mon, 4 May 2026 10:33:03 +0200)
+-- | 	[Build configuration]
+-- | Mozart directory: /home/matdubuisson/Desktop/mozart2
+-- | Mozart build directory: /home/matdubuisson/Desktop/mozart2/build
+-- | CMake CXX standard: 17
+-- | CMake CXX standard required: ON
+-- | Default Mozart generator flags: --std=c++17;-Wno-invalid-noreturn;-Wno-return-type;-Wno-braced-scalar-init
+-- | Building inside the source tree: 'dist' target disabled
+--  \
+--   | ________________[vm]________________
+--   | 	[EP BASE]
+--   | ep_base: /home/matdubuisson/Desktop/mozart2/build/externals
+--   | 	[LLVM paths]
+--   | Default LLVM source directory: /home/matdubuisson/Desktop/mozart2/build/externals/Source/llvm
+--   | Default LLVM build directory: /home/matdubuisson/Desktop/mozart2/build/externals/Build/llvm
+--   | LLVM source directory: /home/matdubuisson/Desktop/mozart2/build/externals/Source/llvm
+--   | LLVM build directory: /home/matdubuisson/Desktop/mozart2/build/externals/Build/llvm
+--   | 	[Mozart generator options]
+--   | Mozart generator flags: --std=c++17;-Wno-invalid-noreturn;-Wno-return-type;-Wno-braced-scalar-init
+--   | Mozart cached build: OFF
+--    \
+--     | ________________[generator]________________
+--      \
+--       | ________________[main]________________
+--       | 	[Generator config]
+-- Performing Test HAVE_FFI_CALL
+-- Performing Test HAVE_FFI_CALL - Success
+-- Found FFI: /usr/lib/x86_64-linux-gnu/libffi.so
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3.1")
+-- Found zstd: /usr/lib/x86_64-linux-gnu/libzstd.so
+-- Found LibXml2: /usr/lib/x86_64-linux-gnu/libxml2.so (found version "2.9.14")
+--       | Found LLVM 22.1.0
+--       | Using LLVMConfig.cmake in: /usr/lib/cmake/llvm/
+--       | LLVM include directories: /usr/include
+--       | LLVM definitions: -D_GNU_SOURCE -D_GLIBCXX_USE_CXX11_ABI=1 -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+--       | Found Clang using ClangConfig.cmake in: /usr/lib/cmake/clang/
+--       | Generated executable: generator
+--       | ______________________________________
+--      /
+--     | ___________________________________________
+--    /
+--    \
+--     | ________________[vm]________________
+--      \
+--       | ________________[main]________________
+--       | Mozart generator flags: --std=c++17;-Wno-invalid-noreturn;-Wno-return-type;-Wno-braced-scalar-init;
+--       | 	[Generated sources]
+--       | Generated sources cached directory: /home/matdubuisson/Desktop/mozart2/vm/vm/main/cached/
+--       | Generated sources binary directory: /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated/
+--       | Generated commands in /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated//mozart.gen
+--       | No pre-generated files found in /home/matdubuisson/Desktop/mozart2/vm/vm/main/cached/
+--       | Generated sources directory: /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated/
+--       | ______________________________________
+--      /
+--     | ____________________________________
+--    /
+--    \
+--     | ________________[boostenv]________________
+--      \
+--       | ________________[main]________________
+--       | 	[Boost library]
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+--       | Split CXX flags: 
+--       | GMP prefix: 
+--       | Found GMP: /usr/include/x86_64-linux-gnu/gmp.h and /usr/lib/x86_64-linux-gnu/libgmp.a
+--       | Mozart generator flags: --std=c++17;-Wno-invalid-noreturn;-Wno-return-type;-Wno-braced-scalar-init;;-DUSE_GMP
+--       | CXX standard option: -std=c++0x
+--       | 	[Mozart VM library]
+--       | Generated sources directory: /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated/
+--       | Generated boostsources cached directory: /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/cached/
+--       | Generated boostsources binary directory: /home/matdubuisson/Desktop/mozart2/build/vm/boostenv/main/generated/
+--       | 	[Sources generation]
+--       | Generated commands in /home/matdubuisson/Desktop/mozart2/build/vm/boostenv/main/generated//boostenv.gen
+--       | 	[Generated boost sources config]
+--       | Pre-generated files found in /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/cached/
+--       | Generated boost sources directory: /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/cached/
+--       | ______________________________________
+--      /
+--      \
+--       | ________________[lib]________________
+--       | _____________________________________
+--      /
+--     | __________________________________________
+--    /
+--   | ____________________________________
+--  /
+--  \
+--   | ________________[bootcompiler]________________
+-- Found Java: /usr/bin/java (found version "1.8.0.472") found components: Runtime
+--   | SBT Java options: -Xms512M;-Xmx1024M;-Xss1M
+--   | SBT command: /usr/bin/java;-Xms512M;-Xmx1024M;-Xss1M;-Dfile.encoding=UTF-8;-jar;/home/matdubuisson/Desktop/mozart2/bootcompiler/sbt-launch.jar
+--   | Commands generated in /home/matdubuisson/Desktop/mozart2/build/bootcompiler/bootcompiler.jar
+--   | ______________________________________________
+--  /
+--  \
+--   | ________________[boosthost]________________
+--    \
+--     | ________________[emulator]________________
+--     | 	[Config paths]
+--     | Mozart directory: /home/matdubuisson/Desktop/mozart2/boosthost/emulator/../..
+--     | Mozart build directory: /home/matdubuisson/Desktop/mozart2/build/boosthost/emulator/../..
+--     | 	[Config compiler]
+--     | CMake CXX flags: -Wall -std=c++0x 
+--     | 	[Boost library]
+--     | Mozart boost use static libraries: ON
+--     | 	[GMP config]
+--     | GMP prefix: 
+--     | Found GMP: /usr/include/x86_64-linux-gnu/gmp.h and /usr/lib/x86_64-linux-gnu/libgmp.a
+--     | 	[Mozart VM library]
+--     | 	[Mozart VM Boost environment library]
+--     | 	[Executable compilation]
+--     | Generated executable: ozengine
+--     | __________________________________________
+--    /
+--   | ___________________________________________
+--  /
+--  \
+--   | ________________[lib]________________
+--   | 	[Paths config]
+--   | Mozart directory: /home/matdubuisson/Desktop/mozart2/lib/..
+--   | Mozart build directory: /home/matdubuisson/Desktop/mozart2/build/lib/..
+--   | Mozart lib directory: /home/matdubuisson/Desktop/mozart2/lib/main
+--   | Mozart compiler directory: /home/matdubuisson/Desktop/mozart2/lib/compiler
+--   | 	[OS-dependent config]
+--   | Path separation: :
+--   | 	[Files to be compiled]
+--   | Base functor: /home/matdubuisson/Desktop/mozart2/lib/main/base/Base.oz
+--   | Runtime functor: /home/matdubuisson/Desktop/mozart2/lib/compiler/RunTime.oz
+--   | Init functor: /home/matdubuisson/Desktop/mozart2/lib/main/init/Init.oz
+--   | Sys functors: /home/matdubuisson/Desktop/mozart2/lib/main/sys/Property.oz;/home/matdubuisson/Desktop/mozart2/lib/main/sys/Space.oz;/home/matdubuisson/Desktop/mozart2/lib/main/sys/Pickle.oz;/home/matdubuisson/Desktop/mozart2/lib/main/support/CompilerSupport.oz;/home/matdubuisson/Desktop/mozart2/lib/main/support/ErrorListener.oz;/home/matdubuisson/Desktop/mozart2/lib/main/support/Listener.oz;/home/matdubuisson/Desktop/mozart2/lib/main/support/Narrator.oz;/home/matdubuisson/Desktop/mozart2/lib/main/support/ObjectSupport.oz;/home/matdubuisson/Desktop/mozart2/lib/main/support/Type.oz;/home/matdubuisson/Desktop/mozart2/lib/main/sp/Error.oz;/home/matdubuisson/Desktop/mozart2/lib/main/sp/ErrorFormatters.oz;/home/matdubuisson/Desktop/mozart2/lib/main/op/Open.oz;/home/matdubuisson/Desktop/mozart2/lib/main/cp/Combinator.oz;/home/matdubuisson/Desktop/mozart2/lib/main/cp/RecordC.oz;/home/matdubuisson/Desktop/mozart2/lib/main/ap/Application.oz;/home/matdubuisson/Desktop/mozart2/lib/../vm/boostenv/lib/OS.oz
+--   | Compiler functors: Annotate.oz;Assembler.oz;BackquoteMacro.oz;Builtins.oz;CodeEmitter.oz;CodeGen.oz;CodeStore.oz;Compiler.oz;Core.oz;ForLoop.oz;GroundZip.oz;Lexer.oz;ListComprehension.oz;Macro.oz;NewAssembler.oz;Parser.oz;PEG.oz;Preprocessor.oz;PrintName.oz;StaticAnalysis.oz;Unnester.oz;WhileLoop.oz
+--   | Other library functors: /home/matdubuisson/Desktop/mozart2/lib/main/wp/TkBoot.oz;/home/matdubuisson/Desktop/mozart2/lib/main/wp/Tk.oz;/home/matdubuisson/Desktop/mozart2/lib/main/wp/TkTools.oz;/home/matdubuisson/Desktop/mozart2/lib/main/wp/Tix.oz;/home/matdubuisson/Desktop/mozart2/lib/../vm/boostenv/lib/VM.oz
+--   | 	[Boot compiler for compiler functors config (stage 0)]
+--   | Stage 0 cache: /home/matdubuisson/Desktop/mozart2/build/lib/stage0
+--   | Stage 0 cache system: /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system
+--   | Stage 0 base ozf: /home/matdubuisson/Desktop/mozart2/build/lib/stage0/Base.ozf
+--   | Stage 0 init ozf: /home/matdubuisson/Desktop/mozart2/build/lib/stage0/Init.ozf
+--   | Stage 0 search load: cache=/home/matdubuisson/Desktop/mozart2/build/lib/stage0
+--   | Java options: -Xmx1024m
+--   | Boot compiler jar: /home/matdubuisson/Desktop/mozart2/build/lib/../bootcompiler/bootcompiler.jar
+--   | Boot compiler defines: -D;NO_GUMP
+--   | Boot compiler base env data file: /home/matdubuisson/Desktop/mozart2/build/lib/stage0/baseenv.txt
+--   | Boot compiler command: /usr/bin/java;-jar;-Xmx1024m;/home/matdubuisson/Desktop/mozart2/build/lib/../bootcompiler/bootcompiler.jar
+--   | Boot compiler common options: -m;/home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated//;-D;NO_GUMP
+--   | Boot compiler common depends: gensources;bootcompiler;/home/matdubuisson/Desktop/mozart2/build/lib/../bootcompiler/bootcompiler.jar
+--   | Stage 0 outputs: /home/matdubuisson/Desktop/mozart2/build/lib/stage0/Base.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/RunTime.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/Init.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Property.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Space.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Pickle.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/CompilerSupport.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/ErrorListener.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Listener.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Narrator.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/ObjectSupport.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Type.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Error.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/ErrorFormatters.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Open.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Combinator.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/RecordC.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Application.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/OS.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Compile.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Annotate.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Assembler.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/BackquoteMacro.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Builtins.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/CodeEmitter.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/CodeGen.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/CodeStore.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Compiler.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Core.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/ForLoop.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/GroundZip.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Lexer.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/ListComprehension.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Macro.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/NewAssembler.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Parser.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/PEG.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Preprocessor.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/PrintName.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/StaticAnalysis.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Unnester.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/WhileLoop.ozf
+--   | 	[Compiler for critical functors config (stage 1)]
+--   | Stage 1 cache: /home/matdubuisson/Desktop/mozart2/build/lib/stage1
+--   | Stage 1 cache system: /home/matdubuisson/Desktop/mozart2/build/lib/stage1/x-oz/system
+--   | Stage 1 search load: cache=/home/matdubuisson/Desktop/mozart2/build/lib/stage1:cache=/home/matdubuisson/Desktop/mozart2/build/lib/stage0
+--   | Stage 1 base ozf: /home/matdubuisson/Desktop/mozart2/build/lib/stage1/Base.ozf
+--   | Stage 1 runtime ozf: /home/matdubuisson/Desktop/mozart2/build/lib/stage1/x-oz/system/RunTime.ozf
+--   | Final init ozf: /home/matdubuisson/Desktop/mozart2/build/lib/Init.ozf
+--   | Stage 1 outputs: /home/matdubuisson/Desktop/mozart2/build/lib/stage1/x-oz/system/RunTime.ozf
+--   | 	[Compiler for other functors config (stage 2)]
+--   | Stage 2 cache: /home/matdubuisson/Desktop/mozart2/build/lib/stage2
+--   | Stage 2 cache system: /home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system
+--   | Stage 2 search load: cache=/home/matdubuisson/Desktop/mozart2/build/lib/stage2:cache=/home/matdubuisson/Desktop/mozart2/build/lib/stage1:cache=/home/matdubuisson/Desktop/mozart2/build/lib/stage0
+--   | Stage 2 outputs: /home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Property.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Space.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Pickle.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/CompilerSupport.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/ErrorListener.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Listener.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Narrator.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/ObjectSupport.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Type.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Error.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/ErrorFormatters.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Open.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Combinator.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/RecordC.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Application.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/OS.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Compile.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Annotate.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Assembler.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/BackquoteMacro.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Builtins.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/CodeEmitter.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/CodeStore.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Compiler.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Core.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/ForLoop.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/GroundZip.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Lexer.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/ListComprehension.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Macro.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/NewAssembler.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Parser.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/PEG.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Preprocessor.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/PrintName.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/StaticAnalysis.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/Unnester.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage2/x-oz/system/WhileLoop.ozf
+--   | 	[Compiler for rest of the library config (stage 3)]
+--   | Stage 3 cache: /home/matdubuisson/Desktop/mozart2/build/lib/stage3
+--   | Stage 3 cache system: /home/matdubuisson/Desktop/mozart2/build/lib/stage3/x-oz/system
+--   | Stage 3 search load: cache=/home/matdubuisson/Desktop/mozart2/build/lib/stage3:cache=/home/matdubuisson/Desktop/mozart2/build/lib/stage2:cache=/home/matdubuisson/Desktop/mozart2/build/lib/stage1:cache=/home/matdubuisson/Desktop/mozart2/build/lib/stage0
+--   | Stage 3 outputs: /home/matdubuisson/Desktop/mozart2/build/lib/stage3/x-oz/system/TkBoot.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage3/x-oz/system/Tk.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage3/x-oz/system/TkTools.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage3/x-oz/system/Tix.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/stage3/x-oz/system/VM.ozf
+--   | 	[Target and install config]
+--   | Library cache: /home/matdubuisson/Desktop/mozart2/build/lib/cache
+--   | Library cache system: /home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system
+--   | Library search load: cache=/home/matdubuisson/Desktop/mozart2/build/lib/cache
+--   | Library functors ozf: /home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/RunTime.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Property.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Space.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Pickle.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/CompilerSupport.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/ErrorListener.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Listener.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Narrator.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/ObjectSupport.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Type.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Error.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/ErrorFormatters.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Open.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Combinator.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/RecordC.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Application.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/OS.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Compile.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Annotate.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Assembler.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/BackquoteMacro.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Builtins.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/CodeEmitter.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/CodeGen.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/CodeStore.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Compiler.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Core.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/ForLoop.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/GroundZip.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Lexer.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/ListComprehension.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Macro.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/NewAssembler.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Parser.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/PEG.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Preprocessor.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/PrintName.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/StaticAnalysis.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Unnester.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/WhileLoop.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/TkBoot.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Tk.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/TkTools.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/Tix.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/VM.ozf
+--   | 	[Supplementary files]
+--   | Supplementary files: images/mini-dec.xbm;images/mini-inc.xbm
+--   | Target supplementary files: /home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/images/mini-dec.xbm;/home/matdubuisson/Desktop/mozart2/build/lib/cache/x-oz/system/images/mini-inc.xbm
+--    \
+--     | ________________[tools]________________
+--      \
+--       | ________________[inspector]________________
+--       | 	[Inspector files]
+--       | Inspector functors: /home/matdubuisson/Desktop/mozart2/lib/tools/inspector/InspectorMain.oz;/home/matdubuisson/Desktop/mozart2/lib/tools/inspector/InspectorOptions.oz;/home/matdubuisson/Desktop/mozart2/lib/tools/inspector/Reflection.oz;/home/matdubuisson/Desktop/mozart2/lib/tools/inspector/treewidget/CreateObjects.oz;/home/matdubuisson/Desktop/mozart2/lib/tools/inspector/treewidget/DrawObjects.oz;/home/matdubuisson/Desktop/mozart2/lib/tools/inspector/treewidget/GraphicSupport.oz;/home/matdubuisson/Desktop/mozart2/lib/tools/inspector/treewidget/Helper.oz;/home/matdubuisson/Desktop/mozart2/lib/tools/inspector/treewidget/LayoutObjects.oz;/home/matdubuisson/Desktop/mozart2/lib/tools/inspector/treewidget/RelationManager.oz;/home/matdubuisson/Desktop/mozart2/lib/tools/inspector/treewidget/StoreListener.oz;/home/matdubuisson/Desktop/mozart2/lib/tools/inspector/treewidget/TreeNodes.oz;/home/matdubuisson/Desktop/mozart2/lib/tools/inspector/treewidget/TreeWidget.oz
+--       | Inspector functor: /home/matdubuisson/Desktop/mozart2/lib/tools/inspector/Inspector.oz
+--       | Inspector sub directory: /home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector
+--       | Inspector functors ozf: /home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/InspectorMain.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/InspectorOptions.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/Reflection.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/CreateObjects.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/DrawObjects.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/GraphicSupport.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/Helper.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/LayoutObjects.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/RelationManager.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/StoreListener.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/TreeNodes.ozf;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/inspector/TreeWidget.ozf
+--       | Inspector ozf: /home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/Inspector.ozf
+--       | 	[Supplementary files]
+--       | Source image directory: /home/matdubuisson/Desktop/mozart2/lib/tools/inspector/images
+--       | Binary image directory: /home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/images/inspector
+--       | Target supplementary files: /home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/images/inspector/depth.jpg;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/images/inspector/depth.xbm;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/images/inspector/sep.xbm;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/images/inspector/stop.xbm;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/images/inspector/width.jpg;/home/matdubuisson/Desktop/mozart2/build/lib/tools/inspector/images/inspector/width.xbm
+--       | ___________________________________________
+--      /
+--      \
+--       | ________________[browser]________________
+--       | 	[Browser files]
+--       | Browser functor: /home/matdubuisson/Desktop/mozart2/lib/tools/browser/Browser.oz
+--       | Browser ozf: /home/matdubuisson/Desktop/mozart2/build/lib/tools/browser/Browser.ozf
+--       | 	[Supplementary files]
+--       | Source image directory: /home/matdubuisson/Desktop/mozart2/lib/tools/browser/images
+--       | Binary image directory: /home/matdubuisson/Desktop/mozart2/build/lib/tools/browser/images
+--       | Target supplementary files: /home/matdubuisson/Desktop/mozart2/build/lib/tools/browser/images/browserIcon.xbm;/home/matdubuisson/Desktop/mozart2/build/lib/tools/browser/images/browserMIcon.xbm;/home/matdubuisson/Desktop/mozart2/build/lib/tools/browser/images/stop.xbm
+--       | _________________________________________
+--      /
+--      \
+--       | ________________[panel]________________
+--       | 	[Panel files]
+--       | Panel functor: /home/matdubuisson/Desktop/mozart2/lib/tools/panel/Panel.oz
+--       | Panel ozf: /home/matdubuisson/Desktop/mozart2/build/lib/tools/panel/Panel.ozf
+--       | _______________________________________
+--      /
+--     | _______________________________________
+--    /
+--   | _____________________________________
+--  /
+--  \
+--   | ________________[opi]________________
+--    \
+--     | ________________[opi]________________
+--     | OPI functors: /home/matdubuisson/Desktop/mozart2/opi/opi/OPI.oz;/home/matdubuisson/Desktop/mozart2/opi/opi/Emacs.oz;/home/matdubuisson/Desktop/mozart2/opi/opi/OPIEnv.oz;/home/matdubuisson/Desktop/mozart2/opi/opi/OPIServer.oz
+--     | OPI functors ozf: /home/matdubuisson/Desktop/mozart2/build/opi/opi/OPI.ozf;/home/matdubuisson/Desktop/mozart2/build/opi/opi/Emacs.ozf;/home/matdubuisson/Desktop/mozart2/build/opi/opi/OPIEnv.ozf;/home/matdubuisson/Desktop/mozart2/build/opi/opi/OPIServer.ozf
+--     | _____________________________________
+--    /
+--    \
+--     | ________________[emacs]________________
+-- Using emacs from: /usr/bin/emacs
+--     | Emacs options: -q;-batch;-f;batch-byte-compile
+--     | Emacs mode sources: /home/matdubuisson/Desktop/mozart2/opi/emacs/oz.el;/home/matdubuisson/Desktop/mozart2/opi/emacs/oz-server.el;/home/matdubuisson/Desktop/mozart2/opi/emacs/oz-extra.el;/home/matdubuisson/Desktop/mozart2/opi/emacs/mozart.el
+--     | All elc files: /home/matdubuisson/Desktop/mozart2/build/opi/emacs/oz.elc;/home/matdubuisson/Desktop/mozart2/build/opi/emacs/oz-server.elc;/home/matdubuisson/Desktop/mozart2/build/opi/emacs/oz-extra.elc;/home/matdubuisson/Desktop/mozart2/build/opi/emacs/mozart.elc
+--     | _______________________________________
+--    /
+--   | _____________________________________
+--  /
+--  \
+--   | ________________[wish]________________
+-- Found Tclsh: /bin/tclsh (found version "8.6")
+-- Found TCL: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- Found TCLTK: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- Found TK: /usr/lib/x86_64-linux-gnu/libtk.so
+--   | CMake CXX flags:  -DUSE_INTERP_RESULT=1
+--   | Main source: unixmain.cc
+--   | New executable: ozwish
+--   | Links libraries: /usr/lib/x86_64-linux-gnu/libtcl.so /usr/lib/x86_64-linux-gnu/libtk.so
+--   | Links library: pthread
+--   | ______________________________________
+--  /
+--  \
+--   | ________________[stdlib]________________
+--    \
+--     | ________________[wp]________________
+--      \
+--       | ________________[qtk]________________
+--       | Path separation: :
+--       | QTK functors 1: /home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkImageLibBoot.oz
+--       | QTK functors 2: /home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkDropdownbutton_bitmap.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkNumberentry_bitmap.oz
+--       | QTK functors 3: /home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/PrintCanvas.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/Prototyper.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTk.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkBare.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkButton.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkCanvas.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkCheckbutton.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkDevel.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkDropdownlistbox.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkEntry.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkFrame.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkGrid.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkImage.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkLabel.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkListbox.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkMenu.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkNumberentry.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkPanel.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkPlaceholder.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkRadiobutton.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkRubberframe.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkScale.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkScrollbar.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkScrollframe.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkSpace.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkText.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/QTkToolbar.oz;/home/matdubuisson/Desktop/mozart2/stdlib/wp/qtk/TkTranslator.oz
+--       | QTK functors ozf 1: /home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkImageLibBoot.ozf
+--       | QTK functors ozf 2: /home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkDropdownbutton_bitmap.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkNumberentry_bitmap.ozf
+--       | QTK functors ozf 3: /home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/PrintCanvas.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/Prototyper.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTk.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkBare.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkButton.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkCanvas.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkCheckbutton.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkDevel.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkDropdownlistbox.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkEntry.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkFrame.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkGrid.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkImage.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkLabel.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkListbox.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkMenu.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkNumberentry.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkPanel.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkPlaceholder.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkRadiobutton.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkRubberframe.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkScale.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkScrollbar.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkScrollframe.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkSpace.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkText.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/QTkToolbar.ozf;/home/matdubuisson/Desktop/mozart2/build/stdlib/wp/qtk/TkTranslator.ozf
+--       | _____________________________________
+--      /
+--     | ____________________________________
+--    /
+--   | ________________________________________
+--  /
+-- | 	[CPack package configuration]
+-- | Mozart system name: linux
+-- | CPack package file name: mozart2-unknown-x86_64-linux
+-- | CPack package name: mozart2
+-- | CPack package description summary: Mozart Programming System v2
+-- | CPack package version: unknown
+-- | CPack package vendor: Université catholique de Louvain
+-- | CPack package file license: /home/matdubuisson/Desktop/mozart2/LICENSE.txt
+-- | CPack package contact: Sébastien Doeraene <sjrdoeraene@gmail.com>
+-- | 	[CPack bundle configuration]
+-- | MACOS resources directory: /home/matdubuisson/Desktop/mozart2/macos
+-- | CPack bundle name: Mozart2
+-- | CPack bundle plist: /home/matdubuisson/Desktop/mozart2/macos/Info.plist
+-- | CPack bundle startup command: /home/matdubuisson/Desktop/mozart2/macos/startup
+-- | CPack bundle icon: /home/matdubuisson/Desktop/mozart2/macos/mozart.icns
+-- | 	[CPack debian generator configuration]
+-- | CPack debian package architecture: amd64
+-- | CPack debian package version: unknown
+-- | CPack debian package section: devel
+-- | CPack debian package priority: optional
+-- | CPack debian package shlibdeps: ON
+-- | CPack debian package depends: emacs
+-- | 	[CPack rpm generator configuration]
+-- | CPack rpm package architecture: x86_64
+-- | CPack rpm package autoreq: yes
+-- | CPack rpm package requires: emacs
+-- | CPack rpm package group: Development/Languages
+-- | 	[CPack source generator]
+-- | CPack source generator: ZIP
+-- | CPack source ignore files: /\\.git;\\.astbi$;\\.ast$;/bootcompiler/project/project/;/bootcompiler/project/target/;/bootcompiler/target/
+-- | 	[CPack]
+-- | Include CPack
+-- Configuring done (0.9s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/matdubuisson/Desktop/mozart2/build
+matdubuisson@rogy:~/Desktop/mozart2$ cd build/
+matdubuisson@rogy:~/Desktop/mozart2/build$ make -B gensources genboostsources VERBOSE=1
+/usr/bin/cmake -S/home/matdubuisson/Desktop/mozart2 -B/home/matdubuisson/Desktop/mozart2/build --check-build-system CMakeFiles/Makefile.cmake 0
+make  -f CMakeFiles/Makefile2 gensources
+make[1]: Entering directory '/home/matdubuisson/Desktop/mozart2/build'
+/usr/bin/cmake -S/home/matdubuisson/Desktop/mozart2 -B/home/matdubuisson/Desktop/mozart2/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /home/matdubuisson/Desktop/mozart2/build/CMakeFiles 4
+make  -f CMakeFiles/Makefile2 vm/vm/main/CMakeFiles/gensources.dir/all
+make[2]: Entering directory '/home/matdubuisson/Desktop/mozart2/build'
+make  -f vm/generator/main/CMakeFiles/generator.dir/build.make vm/generator/main/CMakeFiles/generator.dir/depend
+make[3]: Entering directory '/home/matdubuisson/Desktop/mozart2/build'
+cd /home/matdubuisson/Desktop/mozart2/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/matdubuisson/Desktop/mozart2 /home/matdubuisson/Desktop/mozart2/vm/generator/main /home/matdubuisson/Desktop/mozart2/build /home/matdubuisson/Desktop/mozart2/build/vm/generator/main /home/matdubuisson/Desktop/mozart2/build/vm/generator/main/CMakeFiles/generator.dir/DependInfo.cmake "--color=" generator
+make[3]: Leaving directory '/home/matdubuisson/Desktop/mozart2/build'
+make  -f vm/generator/main/CMakeFiles/generator.dir/build.make vm/generator/main/CMakeFiles/generator.dir/build
+make[3]: Entering directory '/home/matdubuisson/Desktop/mozart2/build'
+[ 25%] Building CXX object vm/generator/main/CMakeFiles/generator.dir/generator.cc.o
+cd /home/matdubuisson/Desktop/mozart2/build/vm/generator/main && /usr/bin/c++   -O3 -DNDEBUG -std=gnu++17   -D_GNU_SOURCE -D_GLIBCXX_USE_CXX11_ABI=1 -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -std=c++17 -MD -MT vm/generator/main/CMakeFiles/generator.dir/generator.cc.o -MF CMakeFiles/generator.dir/generator.cc.o.d -o CMakeFiles/generator.dir/generator.cc.o -c /home/matdubuisson/Desktop/mozart2/vm/generator/main/generator.cc
+[ 25%] Building CXX object vm/generator/main/CMakeFiles/generator.dir/interfaces.cc.o
+cd /home/matdubuisson/Desktop/mozart2/build/vm/generator/main && /usr/bin/c++   -O3 -DNDEBUG -std=gnu++17   -D_GNU_SOURCE -D_GLIBCXX_USE_CXX11_ABI=1 -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -std=c++17 -MD -MT vm/generator/main/CMakeFiles/generator.dir/interfaces.cc.o -MF CMakeFiles/generator.dir/interfaces.cc.o.d -o CMakeFiles/generator.dir/interfaces.cc.o -c /home/matdubuisson/Desktop/mozart2/vm/generator/main/interfaces.cc
+[ 50%] Building CXX object vm/generator/main/CMakeFiles/generator.dir/implementations.cc.o
+cd /home/matdubuisson/Desktop/mozart2/build/vm/generator/main && /usr/bin/c++   -O3 -DNDEBUG -std=gnu++17   -D_GNU_SOURCE -D_GLIBCXX_USE_CXX11_ABI=1 -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -std=c++17 -MD -MT vm/generator/main/CMakeFiles/generator.dir/implementations.cc.o -MF CMakeFiles/generator.dir/implementations.cc.o.d -o CMakeFiles/generator.dir/implementations.cc.o -c /home/matdubuisson/Desktop/mozart2/vm/generator/main/implementations.cc
+[ 50%] Building CXX object vm/generator/main/CMakeFiles/generator.dir/builtins.cc.o
+cd /home/matdubuisson/Desktop/mozart2/build/vm/generator/main && /usr/bin/c++   -O3 -DNDEBUG -std=gnu++17   -D_GNU_SOURCE -D_GLIBCXX_USE_CXX11_ABI=1 -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -std=c++17 -MD -MT vm/generator/main/CMakeFiles/generator.dir/builtins.cc.o -MF CMakeFiles/generator.dir/builtins.cc.o.d -o CMakeFiles/generator.dir/builtins.cc.o -c /home/matdubuisson/Desktop/mozart2/vm/generator/main/builtins.cc
+[ 75%] Building CXX object vm/generator/main/CMakeFiles/generator.dir/utils.cc.o
+cd /home/matdubuisson/Desktop/mozart2/build/vm/generator/main && /usr/bin/c++   -O3 -DNDEBUG -std=gnu++17   -D_GNU_SOURCE -D_GLIBCXX_USE_CXX11_ABI=1 -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -std=c++17 -MD -MT vm/generator/main/CMakeFiles/generator.dir/utils.cc.o -MF CMakeFiles/generator.dir/utils.cc.o.d -o CMakeFiles/generator.dir/utils.cc.o -c /home/matdubuisson/Desktop/mozart2/vm/generator/main/utils.cc
+[ 75%] Linking CXX executable generator
+cd /home/matdubuisson/Desktop/mozart2/build/vm/generator/main && /usr/bin/cmake -E cmake_link_script CMakeFiles/generator.dir/link.txt --verbose=1
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/generator.dir/link.d CMakeFiles/generator.dir/generator.cc.o CMakeFiles/generator.dir/interfaces.cc.o CMakeFiles/generator.dir/implementations.cc.o CMakeFiles/generator.dir/builtins.cc.o CMakeFiles/generator.dir/utils.cc.o -o generator  /usr/lib/libclangFrontend.a /usr/lib/libclangAST.a /usr/lib/libclangOptions.a /usr/lib/libclangParse.a /usr/lib/libclangSerialization.a /usr/lib/libclangSema.a /usr/lib/libclangAPINotes.a /usr/lib/libclangEdit.a /usr/lib/libclangAnalysisLifetimeSafety.a /usr/lib/libclangAnalysis.a /usr/lib/libclangASTMatchers.a /usr/lib/libclangAST.a /usr/lib/libclangFormat.a /usr/lib/libclangToolingInclusions.a /usr/lib/libclangToolingCore.a /usr/lib/libclangRewrite.a /usr/lib/libclangLex.a /usr/lib/libclangBasic.a /usr/lib/libclangSupport.a /usr/lib/libLLVM.so.22.1
+make[3]: Leaving directory '/home/matdubuisson/Desktop/mozart2/build'
+[ 75%] Built target generator
+make  -f vm/vm/main/CMakeFiles/gensources.dir/build.make vm/vm/main/CMakeFiles/gensources.dir/depend
+make[3]: Entering directory '/home/matdubuisson/Desktop/mozart2/build'
+cd /home/matdubuisson/Desktop/mozart2/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/matdubuisson/Desktop/mozart2 /home/matdubuisson/Desktop/mozart2/vm/vm/main /home/matdubuisson/Desktop/mozart2/build /home/matdubuisson/Desktop/mozart2/build/vm/vm/main /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/CMakeFiles/gensources.dir/DependInfo.cmake "--color=" gensources
+Dependee "/home/matdubuisson/Desktop/mozart2/build/vm/vm/main/CMakeFiles/gensources.dir/DependInfo.cmake" is newer than depender "/home/matdubuisson/Desktop/mozart2/build/vm/vm/main/CMakeFiles/gensources.dir/depend.internal".
+Dependee "/home/matdubuisson/Desktop/mozart2/build/vm/vm/main/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/home/matdubuisson/Desktop/mozart2/build/vm/vm/main/CMakeFiles/gensources.dir/depend.internal".
+Scanning dependencies of target gensources
+make[3]: Leaving directory '/home/matdubuisson/Desktop/mozart2/build'
+make  -f vm/vm/main/CMakeFiles/gensources.dir/build.make vm/vm/main/CMakeFiles/gensources.dir/build
+make[3]: Entering directory '/home/matdubuisson/Desktop/mozart2/build'
+[100%] Generate sources for mozart
+cd /home/matdubuisson/Desktop/mozart2/vm/vm/main && /usr/bin/clang++ -emit-ast -o /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated//mozart.ast -DMOZART_GENERATOR --std=c++17 -Wno-invalid-noreturn -Wno-return-type -Wno-braced-scalar-init /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh
+cd /home/matdubuisson/Desktop/mozart2/vm/vm/main && /home/matdubuisson/Desktop/mozart2/build/vm/generator/main/generator intfimpl /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated//mozart.ast /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated//
+cd /home/matdubuisson/Desktop/mozart2/vm/vm/main && /usr/bin/clang++ -emit-ast -o /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated//coremodules.astbi -I /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated/ -DMOZART_BUILTIN_GENERATOR --std=c++17 -Wno-invalid-noreturn -Wno-return-type -Wno-braced-scalar-init /home/matdubuisson/Desktop/mozart2/vm/vm/main/coremodules.hh
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/coremodules.hh:28:
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28:
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:17: warning: unknown attribute 'gnu::no_dangling' ignored [-Wunknown-attributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |                 ^~~~~~~~~~~~~~~~
+1 warning generated.
+cd /home/matdubuisson/Desktop/mozart2/vm/vm/main && /home/matdubuisson/Desktop/mozart2/build/vm/generator/main/generator builtins /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated//coremodules.astbi /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated// mozartbuiltins
+cd /home/matdubuisson/Desktop/mozart2/vm/vm/main && /usr/bin/cmake -E remove /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated//mozart.ast /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated//coremodules.astbi
+cd /home/matdubuisson/Desktop/mozart2/vm/vm/main && /usr/bin/cmake -E touch /home/matdubuisson/Desktop/mozart2/build/vm/vm/main/generated//mozart.gen
+make[3]: Leaving directory '/home/matdubuisson/Desktop/mozart2/build'
+[100%] Built target gensources
+make[2]: Leaving directory '/home/matdubuisson/Desktop/mozart2/build'
+/usr/bin/cmake -E cmake_progress_start /home/matdubuisson/Desktop/mozart2/build/CMakeFiles 0
+make[1]: Leaving directory '/home/matdubuisson/Desktop/mozart2/build'
+make  -f CMakeFiles/Makefile2 genboostsources
+make[1]: Entering directory '/home/matdubuisson/Desktop/mozart2/build'
+/usr/bin/cmake -S/home/matdubuisson/Desktop/mozart2 -B/home/matdubuisson/Desktop/mozart2/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /home/matdubuisson/Desktop/mozart2/build/CMakeFiles 0
+make  -f CMakeFiles/Makefile2 vm/boostenv/main/CMakeFiles/genboostsources.dir/all
+make[2]: Entering directory '/home/matdubuisson/Desktop/mozart2/build'
+make  -f vm/boostenv/main/CMakeFiles/genboostsources.dir/build.make vm/boostenv/main/CMakeFiles/genboostsources.dir/depend
+make[3]: Entering directory '/home/matdubuisson/Desktop/mozart2/build'
+cd /home/matdubuisson/Desktop/mozart2/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/matdubuisson/Desktop/mozart2 /home/matdubuisson/Desktop/mozart2/vm/boostenv/main /home/matdubuisson/Desktop/mozart2/build /home/matdubuisson/Desktop/mozart2/build/vm/boostenv/main /home/matdubuisson/Desktop/mozart2/build/vm/boostenv/main/CMakeFiles/genboostsources.dir/DependInfo.cmake "--color=" genboostsources
+make[3]: Leaving directory '/home/matdubuisson/Desktop/mozart2/build'
+make  -f vm/boostenv/main/CMakeFiles/genboostsources.dir/build.make vm/boostenv/main/CMakeFiles/genboostsources.dir/build
+make[3]: Entering directory '/home/matdubuisson/Desktop/mozart2/build'
+make[3]: Nothing to be done for 'vm/boostenv/main/CMakeFiles/genboostsources.dir/build'.
+make[3]: Leaving directory '/home/matdubuisson/Desktop/mozart2/build'
+Built target genboostsources
+make[2]: Leaving directory '/home/matdubuisson/Desktop/mozart2/build'
+/usr/bin/cmake -E cmake_progress_start /home/matdubuisson/Desktop/mozart2/build/CMakeFiles 0
+make[1]: Leaving directory '/home/matdubuisson/Desktop/mozart2/build'
+matdubuisson@rogy:~/Desktop/mozart2/build$ make
+[  3%] Built target generator
+[  4%] Built target gensources
+[  5%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/emulate.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/emulate.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[  5%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/memmanager.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/memmanager.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[  6%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/gcollect.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/gcollect.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[  6%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/unify.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/unify.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[  6%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/sclone.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/sclone.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[  7%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/vm.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/vm.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[  7%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/coredatatypes.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/coredatatypes.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[  8%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/coders.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/coders.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[  8%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/properties.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/properties.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[  9%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/coremodules.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/coremodules.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:35:
+In function ‘mozart::UnstableNode mozart::internal::valueOf(mozart::VM, const mozart::UnstableNode&)’,
+    inlined from ‘mozart::internal::featuresList<mozart::UnstableNode>(mozart::VM, size_t, mozart::UnstableNode*)::<lambda(const mozart::UnstableNode&)>’ at /home/matdubuisson/Desktop/mozart2/vm/vm/main/dynbuilders.hh:194:52,
+    inlined from ‘mozart::UnstableNode mozart::buildListDynamic(VM, size_t, T*, ElemToValue) [with T = UnstableNode; ElemToValue = internal::featuresList<mozart::UnstableNode>(mozart::VM, size_t, mozart::UnstableNode*)::<lambda(const UnstableNode&)>]’ at /home/matdubuisson/Desktop/mozart2/vm/vm/main/dynbuilders.hh:126:39:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/dynbuilders.hh:148:25: warning: ‘<anonymous>’ may be used uninitialized [-Wmaybe-uninitialized]
+  148 |     return UnstableNode();
+      |                         ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/dynbuilders.hh: In function ‘mozart::UnstableNode mozart::buildListDynamic(VM, size_t, T*, ElemToValue) [with T = UnstableNode; ElemToValue = internal::featuresList<mozart::UnstableNode>(mozart::VM, size_t, mozart::UnstableNode*)::<lambda(const UnstableNode&)>]’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/dynbuilders.hh:148:25: note: ‘<anonymous>’ declared here
+  148 |     return UnstableNode();
+      |                         ^
+[  9%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/unpickler.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/unpickler.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[ 10%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/serializer.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/serializer.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[ 10%] Building CXX object vm/vm/main/CMakeFiles/mozartvm.dir/pickler.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/pickler.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+[ 11%] Linking CXX static library libmozartvm.a
+[ 11%] Built target mozartvm
+[ 11%] Built target genboostsources
+[ 11%] Building CXX object vm/boostenv/main/CMakeFiles/mozartvmboost.dir/boostvm.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/boostenv-decl.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/boostenv.hh:32,
+                 from /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/boostvm.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+In file included from /usr/include/boost/system/detail/requires_cxx11.hpp:9,
+                 from /usr/include/boost/system/detail/config.hpp:11,
+                 from /usr/include/boost/system/detail/error_category.hpp:13,
+                 from /usr/include/boost/system/detail/error_code.hpp:14,
+                 from /usr/include/boost/system/errc.hpp:14,
+                 from /usr/include/boost/system/system_error.hpp:9,
+                 from /usr/include/boost/thread/exceptions.hpp:22,
+                 from /usr/include/boost/thread/pthread/thread_data.hpp:10,
+                 from /usr/include/boost/thread/thread_only.hpp:17,
+                 from /usr/include/boost/thread/thread.hpp:12,
+                 from /usr/include/boost/thread.hpp:13,
+                 from /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/boostenv-decl.hh:35:
+/usr/include/boost/bind.hpp: At global scope:
+/usr/include/boost/bind.hpp:36:1: note: ‘#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.’
+   36 | BOOST_PRAGMA_MESSAGE(
+      | ^~~~~~~~~~~~~~~~~~~~
+[ 12%] Building CXX object vm/boostenv/main/CMakeFiles/mozartvmboost.dir/boostenvmodules.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/boostenvmodules.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/boostenvmodules.cc:25:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+In file included from /usr/include/boost/system/detail/requires_cxx11.hpp:9,
+                 from /usr/include/boost/system/detail/config.hpp:11,
+                 from /usr/include/boost/system/detail/error_category.hpp:13,
+                 from /usr/include/boost/system/detail/error_code.hpp:14,
+                 from /usr/include/boost/system/errc.hpp:14,
+                 from /usr/include/boost/system/system_error.hpp:9,
+                 from /usr/include/boost/thread/exceptions.hpp:22,
+                 from /usr/include/boost/thread/pthread/thread_data.hpp:10,
+                 from /usr/include/boost/thread/thread_only.hpp:17,
+                 from /usr/include/boost/thread/thread.hpp:12,
+                 from /usr/include/boost/thread.hpp:13,
+                 from /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/boostenv-decl.hh:35,
+                 from /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/boostenv.hh:32,
+                 from /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/boostenvmodules.hh:29:
+/usr/include/boost/bind.hpp: At global scope:
+/usr/include/boost/bind.hpp:36:1: note: ‘#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.’
+   36 | BOOST_PRAGMA_MESSAGE(
+      | ^~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/string.h:548,
+                 from /usr/include/c++/15/cstring:48,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/lstring-decl.hh:30,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/typeinfo-decl.hh:35,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore-decl.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/vm/vm/main/mozartcore.hh:28:
+In function ‘void* memcpy(void*, const void*, size_t)’,
+    inlined from ‘static boost::asio::ip::basic_resolver_results<InternetProtocol> boost::asio::ip::basic_resolver_results<InternetProtocol>::create(boost::asio::detail::addrinfo_type*, const std::string&, const std::string&) [with InternetProtocol = boost::asio::ip::tcp]’ at /usr/include/boost/asio/ip/basic_resolver_results.hpp:147:15:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:33: warning: ‘void* __builtin___memcpy_chk(void*, const void*, long unsigned int, long unsigned int)’ forming offset [28, 128] is out of the bounds [0, 28] of object ‘endpoint’ with type ‘boost::asio::ip::tcp::endpoint’ {aka ‘boost::asio::ip::basic_endpoint<boost::asio::ip::tcp>’} [-Warray-bounds=]
+   29 |   return __builtin___memcpy_chk (__dest, __src, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+   30 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/boost/asio/ip/basic_resolver.hpp:31,
+                 from /usr/include/boost/asio.hpp:136,
+                 from /home/matdubuisson/Desktop/mozart2/vm/boostenv/main/boostenv-decl.hh:37:
+/usr/include/boost/asio/ip/basic_resolver_results.hpp: In static member function ‘static boost::asio::ip::basic_resolver_results<InternetProtocol> boost::asio::ip::basic_resolver_results<InternetProtocol>::create(boost::asio::detail::addrinfo_type*, const std::string&, const std::string&) [with InternetProtocol = boost::asio::ip::tcp]’:
+/usr/include/boost/asio/ip/basic_resolver_results.hpp:145:45: note: ‘endpoint’ declared here
+  145 |         typename InternetProtocol::endpoint endpoint;
+      |                                             ^~~~~~~~
+[ 12%] Linking CXX static library libmozartvmboost.a
+[ 12%] Built target mozartvmboost
+[ 12%] Building CXX object boosthost/emulator/CMakeFiles/ozemulator.dir/emulator.cc.o
+In file included from /home/matdubuisson/Desktop/mozart2/boosthost/emulator/../../vm/vm/main/mozartcore.hh:36,
+                 from /home/matdubuisson/Desktop/mozart2/boosthost/emulator/../../vm/vm/main/mozart.hh:28,
+                 from /home/matdubuisson/Desktop/mozart2/boosthost/emulator/emulator.cc:25:
+/home/matdubuisson/Desktop/mozart2/boosthost/emulator/../../vm/vm/main/matchdsl.hh:344:15: warning: attribute ignored [-Wattributes]
+  344 |   static bool [[gnu::no_dangling]] call(VM vm, RichNode value, UUID& primitive) {
+      |               ^
+/home/matdubuisson/Desktop/mozart2/boosthost/emulator/../../vm/vm/main/matchdsl.hh:344:15: note: an attribute that appertains to a type-specifier is ignored
+In file included from /home/matdubuisson/Desktop/mozart2/boosthost/emulator/../../vm/vm/main/mozart.hh:52:
+/home/matdubuisson/Desktop/mozart2/boosthost/emulator/../../vm/vm/main/utf.hh: In static member function ‘static mozart::nativeint mozart::internal::ToUTFWCharT<i>::call(char32_t, wchar_t*)’:
+/home/matdubuisson/Desktop/mozart2/boosthost/emulator/../../vm/vm/main/utf.hh:110:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  110 |       static_assert(i != i, "Calling toUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+/home/matdubuisson/Desktop/mozart2/boosthost/emulator/../../vm/vm/main/utf.hh: In static member function ‘static std::pair<char32_t, long int> mozart::internal::FromUTFWCharT<i>::call(const wchar_t*, mozart::nativeint)’:
+/home/matdubuisson/Desktop/mozart2/boosthost/emulator/../../vm/vm/main/utf.hh:225:23: warning: self-comparison always evaluates to false [-Wtautological-compare]
+  225 |       static_assert(i != i, "Calling fromUTF(wchar_t) with an unknown wchar_t");
+      |                     ~~^~~~
+In file included from /usr/include/boost/system/detail/requires_cxx11.hpp:9,
+                 from /usr/include/boost/system/detail/config.hpp:11,
+                 from /usr/include/boost/system/detail/error_category.hpp:13,
+                 from /usr/include/boost/system/detail/error_code.hpp:14,
+                 from /usr/include/boost/system/errc.hpp:14,
+                 from /usr/include/boost/system/system_error.hpp:9,
+                 from /usr/include/boost/thread/exceptions.hpp:22,
+                 from /usr/include/boost/thread/pthread/thread_data.hpp:10,
+                 from /usr/include/boost/thread/thread_only.hpp:17,
+                 from /usr/include/boost/thread/thread.hpp:12,
+                 from /usr/include/boost/thread.hpp:13,
+                 from /home/matdubuisson/Desktop/mozart2/boosthost/emulator/../../vm/boostenv/main/boostenv-decl.hh:35,
+                 from /home/matdubuisson/Desktop/mozart2/boosthost/emulator/../../vm/boostenv/main/boostenv.hh:32,
+                 from /home/matdubuisson/Desktop/mozart2/boosthost/emulator/emulator.cc:26:
+/usr/include/boost/bind.hpp: At global scope:
+/usr/include/boost/bind.hpp:36:1: note: ‘#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.’
+   36 | BOOST_PRAGMA_MESSAGE(
+      | ^~~~~~~~~~~~~~~~~~~~
+[ 13%] Linking CXX executable ozemulator
+[ 13%] Built target ozemulator
+[ 13%] Building the bootcompiler
+[info] welcome to sbt 1.6.2 (Private Build Java 1.8.0_472)
+[info] loading settings for project bootcompiler-build from plugins.sbt ...
+[info] loading project definition from /home/matdubuisson/Desktop/mozart2/bootcompiler/project
+[info] loading settings for project bootcompiler from build.sbt ...
+[info] set current project to bootcompiler (in build file:/home/matdubuisson/Desktop/mozart2/bootcompiler/)
+[info] Including from cache: scopt_2.13-4.1.0.jar
+[info] Including from cache: spray-json_2.13-1.3.6.jar
+[info] Including from cache: scala-parser-combinators_2.13-2.1.1.jar
+[info] Including from cache: scala-library-2.13.8.jar
+[info] Checking every *.class/*.jar file's SHA-1.
+[info] Merging files...
+[warn] Merging 'META-INF/MANIFEST.MF' with strategy 'discard'
+[warn] Strategy 'discard' was applied to a file
+[info] Assembly up to date: /home/matdubuisson/Desktop/mozart2/bootcompiler/target/scala-2.13/bootcompiler-assembly-2.0-SNAPSHOT.jar
+[success] Total time: 2 s, completed 04-May-2026 10:51:05
+[ 13%] Built target bootcompiler
+[ 14%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/Base.ozf
+[ 15%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/RunTime.ozf
+[ 15%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/Init.ozf
+[ 16%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Property.ozf
+[ 16%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Space.ozf
+[ 16%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Pickle.ozf
+[ 17%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/CompilerSupport.ozf
+[ 18%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/ErrorListener.ozf
+[ 18%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Listener.ozf
+[ 19%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Narrator.ozf
+[ 19%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/ObjectSupport.ozf
+[ 20%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Type.ozf
+[ 21%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Error.ozf
+[ 21%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/ErrorFormatters.ozf
+[ 22%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Open.ozf
+[ 22%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Combinator.ozf
+[ 22%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/RecordC.ozf
+[ 22%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Application.ozf
+[ 23%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/OS.ozf
+[ 24%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Compile.ozf
+[ 25%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Annotate.ozf
+[ 26%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Assembler.ozf
+[ 26%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/BackquoteMacro.ozf
+[ 27%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Builtins.ozf
+[ 27%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/CodeEmitter.ozf
+[ 28%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/CodeGen.ozf
+[ 28%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/CodeStore.ozf
+[ 28%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Compiler.ozf
+[ 28%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Core.ozf
+[ 28%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/ForLoop.ozf
+[ 29%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/GroundZip.ozf
+[ 29%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Lexer.ozf
+[ 30%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/ListComprehension.ozf
+[ 30%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Macro.ozf
+[ 30%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/NewAssembler.ozf
+[ 31%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Parser.ozf
+[ 31%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/PEG.ozf
+[ 32%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Preprocessor.ozf
+[ 32%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/PrintName.ozf
+[ 32%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/StaticAnalysis.ozf
+[ 32%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/Unnester.ozf
+[ 33%] (stage 0) /home/matdubuisson/Desktop/mozart2/build/lib/stage0/x-oz/system/WhileLoop.ozf
+[ 33%] Built target library_stage_0
+[ 34%] (stage 1) /home/matdubuisson/Desktop/mozart2/build/lib/stage1/Base.ozf
+
+%****************************************************************
+%**
+%** Error: unhandled exception
+%**
+%** typeError('BitArray' <GRedToUnstable>)
+%**--------------------------------------------------------------
+
+%****************************************************************
+%**
+%** Error: unhandled exception
+%**
+%** typeError('BitArray' <GRedToUnstable>)
+%**--------------------------------------------------------------
+Mozart Compiler unknown (Mon, 4 May 2026 10:33:03 +0200) playing Oz 3
+
+%%% feeding file /home/matdubuisson/Desktop/mozart2/lib/main/base/Base.oz
+%** ------------------ crashed
+make[2]: *** [lib/CMakeFiles/library_stage_1.dir/build.make:81: lib/stage1/Base.ozf] Error 1
+make[1]: *** [CMakeFiles/Makefile2:1072: lib/CMakeFiles/library_stage_1.dir/all] Error 2
+make: *** [Makefile:166: all] Error 2
